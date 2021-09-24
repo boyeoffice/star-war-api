@@ -56,11 +56,10 @@ typings/
 .yarn-integrity
 
 # dotenv environment variables file
-.env
-.env.test
 
 # next.js build output
 .next
 
 # postgress persistence storage
 dbdata
+config.bat
